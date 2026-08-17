@@ -1,0 +1,100 @@
+{
+    "users": [
+        {
+            "firstname": "Sofía",
+            "lastname": "Valdebenito",
+            "email": "sofia.valdebenito@gmail.com",
+            "id": "fba9f22a-b620-4911-9f1b-c925ddc5f2e4"
+        },
+        {
+            "firstname": "Macarena",
+            "lastname": "Romero",
+            "email": "macarena.romero@gmail.com",
+            "id": "658ade64-f4c3-4f10-9f35-fd57b33e98fc"
+        },
+        {
+            "firstname": "Sofía",
+            "lastname": "Romero",
+            "email": "sofia.romero@gmail.com",
+            "id": "f78df9ec-616b-48e1-b48b-82505bbab7d8"
+        },
+        {
+            "firstname": "Marcela",
+            "lastname": "Villa",
+            "email": "marcela.villa@gmail.com",
+            "id": "03815681-c5ff-4803-8be0-0f794968aad0"
+        },
+        {
+            "firstname": "Alexis ",
+            "lastname": "Sancho",
+            "email": "alexis@email.com",
+            "id": "f00abf6c-c634-4ff2-9b6e-9108cacad0ee"
+        },
+        {
+            "firstname": "Gary",
+            "lastname": "Mendez",
+            "email": "gary@email.com",
+            "id": "ee10a809-de64-4a63-92a1-b54571cb135b"
+        },
+        {
+            "firstname": "Antonia",
+            "lastname": "Veliz",
+            "email": "anto@email.com",
+            "id": "74086511-6bb3-4e08-b13d-17c0bd3ecf62"
+        },
+        {
+            "firstname": "Luz",
+            "lastname": "Sierra",
+            "email": "luz@email",
+            "id": "d51a5f0c-f1da-4ab7-894d-44b3730e01e3"
+        },
+        {
+            "firstname": "Leonidas",
+            "lastname": "Suarez",
+            "email": "leo@email.com",
+            "id": "8a4324ab-6872-43a6-8826-7aaef7763d93"
+        },
+        {
+            "firstname": "David",
+            "lastname": "Donoso",
+            "email": "dd@email.com",
+            "id": "8c35b8e4-286e-433e-803d-5e320705e4b4"
+        },
+        {
+            "firstname": "Alberto",
+            "lastname": "Gonzalez",
+            "email": "albert@email.com",
+            "id": "cbb5147d-1621-4ff0-a23f-11be54bcd54a"
+        },
+        {
+            "firstname": "Miguel",
+            "lastname": "Jordano",
+            "email": "mj@email.com",
+            "id": "b9744623-24f7-4bbc-9794-bac6f79a53af"
+        },
+        {
+            "firstname": "Cristián",
+            "lastname": "Rodriguez",
+            "email": "cr17@email.com",
+            "id": "1472b287-6828-42d1-903b-2748ecb18cf7"
+        },
+        {
+            "firstname": "Leonel",
+            "lastname": "Mesa",
+            "email": "lm@email.com",
+            "id": "11635063-3991-4931-8fd9-724c4fc9c189"
+        },
+        {
+            "firstname": "Jaime",
+            "lastname": "Hernandez",
+            "email": "jaiher@email.com",
+            "id": "c367fafc-883b-4ffc-ac3f-83b9b5fea868"
+        },
+        {
+            "firstname": "Antonio",
+            "lastname": "Nieto",
+            "email": "an@email.com",
+            "id": "351070ad-3ebf-429b-a436-095cc75515fe"
+        }
+    ]
+}
